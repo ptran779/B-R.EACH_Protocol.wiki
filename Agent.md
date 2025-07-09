@@ -49,7 +49,7 @@ If no usable gun is equipped (or no ammo is available) **but** the Agent has a m
 
 ## 📌 Notes
 
-- All values are configurable per class.
+- All values will be configurable per class (WIP).
 - Special AI logic is class-specific and tied to abilities/items (e.g., Sniper may gain extra accuracy or movement logic).
 - Future updates may refine targeting and add additional special behaviors.
 
