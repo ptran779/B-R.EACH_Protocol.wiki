@@ -1,3 +1,5 @@
+NOTE: WIKI IS OUT OF DATE. I'M REWORKING THE AI SYSTEM TO FURTHER IMPROVE THE TPS (It's about slightly heavier than mc vanilla mobs: 20-40 us/tick heavier). It also serves as an expandable infrastructure for later AI expansion. All the configuration should still be the same.
+
 # 🧠 Agent AI Behavior – *Aegis Ops Mod*
 
 Agent AI in Aegis Ops is divided into two core systems:
